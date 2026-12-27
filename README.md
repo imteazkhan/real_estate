@@ -302,3 +302,11 @@ Make all navigation links, buttons, property filters, carousel controls, favorit
 - Do not include the external presentation frame, background glow, designer watermark, or portfolio labels from the reference video as part of the website itself.
 
 The final website should look like a custom-designed premium real estate experience worthy of Behance, Dribbble, and Awwwards.
+
+এই ডিজাইনের সবচেয়ে গুরুত্বপূর্ণ বিষয়
+- Typography Masking Effect — বড় লেখার সামনে বিল্ডিং থাকবে।
+- 3D Layering Effect — Background, Text এবং Building আলাদা লেয়ারে থাকবে।
+- Scroll-based Animation — স্ক্রল করার সঙ্গে সঙ্গে কনটেন্ট সুন্দরভাবে পরিবর্তন হবে।
+- Expanding Agent Cards — নির্বাচিত Agent-এর কার্ড বড় হবে।
+- Cinematic Photography — বাস্তবসম্মত প্রিমিয়াম ছবি ব্যবহার করতে হবে।
+- Minimal Luxury UI — অপ্রয়োজনীয় ডিজাইন এলিমেন্ট থাকবে না।
